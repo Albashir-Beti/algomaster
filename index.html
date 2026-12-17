@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore and practise JavaScript algorithms interactively.">
+    <title>AlgoMaster | Algorithm Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Algo<span>Master</span></div>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#algorithms">Algorithms</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="dashboard">
+            <p class="eyebrow">JAVASCRIPT ALGORITHM LAB</p>
+            <h1>Understand Algorithms.<br><span>Think Like a Developer.</span></h1>
+            <p class="hero-text">
+                Explore searching, sorting and data structures
+                through practical JavaScript demonstrations.
+            </p>
+            <a href="#algorithms" class="primary-btn">Explore Algorithms</a>
+        </section>
+
+        <section class="algorithms" id="algorithms">
+            <div class="section-heading">
+                <p class="eyebrow">LEARN BY DOING</p>
+                <h2>Algorithm Explorer</h2>
+                <p>Select an algorithm to start practising.</p>
+            </div>
+
+            <div class="algorithm-grid">
+
+                <article class="algorithm-card">
+                    <div class="card-icon">⌕</div>
+                    <h3>Linear Search</h3>
+                    <p>Find an element by checking items one after another.</p>
+                    <button class="algorithm-btn" data-algorithm="linear">
+                        Practise Now →
+                    </button>
+                </article>
+
+                <article class="algorithm-card">
+                    <div class="card-icon">⌕</div>
+                    <h3>Binary Search</h3>
+                    <p>Find elements efficiently in a sorted array.</p>
+                    <button class="algorithm-btn" data-algorithm="binary">
+                        Practise Now →
+                    </button>
+                </article>
+
+                <article class="algorithm-card">
+                    <div class="card-icon">↕</div>
+                    <h3>Bubble Sort</h3>
+                    <p>Sort elements by repeatedly comparing adjacent values.</p>
+                    <button class="algorithm-btn" data-algorithm="bubble">
+                        Practise Now →
+                    </button>
+                </article>
+
+                <article class="algorithm-card">
+                    <div class="card-icon">⇅</div>
+                    <h3>Selection Sort</h3>
+                    <p>Sort elements by repeatedly selecting the smallest value.</p>
+                    <button class="algorithm-btn" data-algorithm="selection">
+                        Practise Now →
+                    </button>
+                </article>
+
+                <article class="algorithm-card">
+                    <div class="card-icon">▤</div>
+                    <h3>Stack</h3>
+                    <p>Explore Push, Pop and Peek operations using a stack.</p>
+                    <button class="algorithm-btn" data-algorithm="stack">
+                        Practise Now →
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="workspace" id="workspace">
+            <div class="section-heading">
+                <p class="eyebrow">INTERACTIVE PRACTICE</p>
+                <h2 id="workspace-title">Algorithm Workspace</h2>
+                <p id="workspace-description">
+                    Select an algorithm above to begin.
+                </p>
+            </div>
+
+            <div id="algorithm-content" class="workspace-content">
+                <p>Your selected algorithm will appear here.</p>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h2>About AlgoMaster</h2>
+            <p>
+                AlgoMaster is a practical learning project designed
+                to demonstrate JavaScript algorithms, problem-solving
+                techniques and fundamental data structures.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 AlgoMaster. Built with JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
